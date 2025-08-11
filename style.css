@@ -1,1 +1,14 @@
-#Comentario
+/*
+ * Este es un CSS simple para establecer el fondo de la página en blanco.
+ * Se puede guardar como 'style.css'.
+ */
+
+body {
+  /*
+   * 'background-color' es la propiedad CSS para el color de fondo.
+   * 'white' es la palabra clave para el color blanco.
+   * También puedes usar el código hexadecimal: #FFFFFF.
+   */
+  background-color: white;
+}
+
